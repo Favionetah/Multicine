@@ -1,0 +1,13 @@
+{
+    "name": "diego/unimanager",
+    "description": "Sistema de Gestión Académica Tecnologia Web II",
+    "type": "project",
+    "require": {
+        "php": "^8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
